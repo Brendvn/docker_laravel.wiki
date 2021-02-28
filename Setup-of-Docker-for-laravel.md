@@ -37,7 +37,9 @@ Run following commands:
 2. `./cube.sh composer change`
 
 Now the src folder will be populated with Laravel files.
+
 Edit mysql variables in  /src/.env to match these in the mariadb.env file.
+
 Note: `DB_HOST` will be `mariadb`
 
 3. `./cube.sh start build`
