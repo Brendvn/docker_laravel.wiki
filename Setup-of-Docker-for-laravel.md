@@ -48,6 +48,10 @@ To test you database connection and if credentials are correct in `src/.env`
 
 4. `./cube.sh artisan migrate`
 
+### Changes to dockerfiles
+
+If you edit the files in the dockerfiles folder you will need to run `./cube.sh start build`
+
 That should be it...
 Happy coding.
  
