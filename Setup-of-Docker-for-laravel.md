@@ -7,7 +7,7 @@
 >> Setup for composer, nginx and php
 
 > env folder
->> The mariadb.env file in /env folder with credentials
+>> Create mariadb.env file in /env folder with credentials
 
 > ini folder
 >> The php.ini file for setting up xdebug (php version is 8.0 and xdebug version is 3.0.3)
