@@ -37,6 +37,7 @@ Note: `DB_HOST` will be `mariadb`
 3. `./cube.sh start build`
 
 To test you database connection and if credentials are correct in `src/.env`
+
 4. `./cube.sh artisan migrate`
 
 That should be it...
