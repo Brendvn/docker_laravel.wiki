@@ -9,6 +9,12 @@
 > env folder
 >> Create mariadb.env file in /env folder with credentials
 
+```
+MYSQL_DATABASE=xxxxx
+MYSQL_USER=xxxxx
+MYSQL_PASSWORD=xxxxx
+```
+
 > ini folder
 >> The php.ini file for setting up xdebug (php version is 8.0 and xdebug version is 3.0.3)
 
