@@ -4,18 +4,18 @@
 
 ### Folder structure
 > dockerfiles
->> Contain setup for composer, nginx and php
+>> Setup for composer, nginx and php
 
-### env folder
-Create mariadb.env file in /env folder with credentials
+> env folder
+>> The mariadb.env file in /env folder with credentials
 
-### ini folder
-Contains php.ini file for setting up xdebug (php version is 8.0 and xdebug version is 3.0.3)
+> ini folder
+>> The php.ini file for setting up xdebug (php version is 8.0 and xdebug version is 3.0.3)
 
-### nginx folder
-Contains setup for nginx
+> nginx folder
+>> Setup for nginx
 
-### Utility container
+### Utility containers
 
 1. Composer
 2. Artisan
