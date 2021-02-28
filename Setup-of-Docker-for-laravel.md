@@ -2,9 +2,9 @@
 
 ## Docker-compose Setup
 
-
-### dockerfiles
-Contain setup for composer, nginx and php
+### Folder structure
+> dockerfiles
+>> Contain setup for composer, nginx and php
 
 ### env folder
 Create mariadb.env file in /env folder with credentials
