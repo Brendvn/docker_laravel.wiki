@@ -27,17 +27,20 @@ There is a help bash script with simplified commands to help you.
 Create `src` folder in root directory.
 Run following commands:
  
-1. `./cube.sh composer new`.
-2. `./cube.sh composer change`.
+1. `./cube.sh composer new`
+2. `./cube.sh composer change`
 
 Now the src folder will be populated with Laravel files.
 Edit mysql variables in  /src/.env to match these in the mariadb.env file.
 Note: `DB_HOST` will be `mariadb`
 
-3. `./cube.sh start build`.
+3. `./cube.sh start build`
 
 To test you database connection and if credentials are correct in `src/.env`
-4. `./cube.sh artisan migrate`.
+4. `./cube.sh artisan migrate`
+
+That should be it...
+Happy coding.
  
 
 
