@@ -46,6 +46,8 @@ Note: `DB_HOST` will be `mariadb`
 3. `./cube start build`
 
 To test you database connection and if credentials are correct in `src/.env`
+
+
 **Change the DB connection to match mariadb.env**
 **ALSO remember to change the DB_HOST=mariadb**
 
